@@ -33,6 +33,14 @@ jobs:
     - name: Run tests
       run: npm run start-and-test
 
+    - name: Upload visual test evidence on failure
+      if: failure()
+      uses: actions/upload-artifact@v4
+      with:
+        name: visual-test-evidence
+        path: backstop_data/bitmaps_test/
+        if-no-files-found: ignore
+
     - name: Check for changes
       run: |
         if [ -n "$(git status --porcelain)" ]; then
