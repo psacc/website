@@ -1,6 +1,11 @@
 /* global */
 
-@import url('https://fonts.googleapis.com/css?family=Comfortaa');
+@font-face {
+  font-family: 'Comfortaa';
+  font-style: normal;
+  font-weight: 400;
+  src: url('assets/vendor/comfortaa/comfortaa.ttf') format('truetype');
+}
 
 body {
   filter: unset;
@@ -17,7 +22,7 @@ body {
   width: 70%;
   height: 100%;
   animation: fadeIn 1s ease-in-out;
-  background-image: url('https://s.gravatar.com/avatar/f00946fbd1a30d45a1122c2d1b7cb966?s=2048');
+  background-image: url('assets/portrait.jpg');
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;

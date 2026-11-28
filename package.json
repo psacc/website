@@ -16,7 +16,7 @@
     "lint": "npm run format && npm run lint:html && npm run lint:css && npm run lint:js",
     "prepare": "husky install",
     "clean": "rm -rf dist",
-    "build": "npm run clean && mkdir -p dist && cp -R src/* dist/",
+    "build": "npm run clean && mkdir -p dist/assets && cp -R src/* dist/ && cp -R vendor dist/assets/vendor && node scripts/fetch-portrait.mjs",
     "test:visual": "backstop test --no-open",
     "test:visual:approve": "backstop approve",
     "test": "npm run lint && npm run test:visual",
